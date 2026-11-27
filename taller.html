@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>El taller · Ferralla</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Com funciona el taller de reparació Ferralla i quan obrim.">
+<meta name="theme-color" content="#25282c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@200;300;400&family=IBM+Plex+Mono:wght@400&display=swap">
+<link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+<header class="cap">
+  <a class="logo box" href="./">Ferralla</a>
+  <nav class="nav" aria-label="Principal">
+    <a href="agenda.html" data-nav="agenda">Agenda</a>
+    <a href="taller.html" data-nav="taller">El taller</a>
+  </nav>
+  <span class="estat mono" aria-live="polite"></span>
+</header>
+
+<main id="swup" data-page="taller">
+  <header class="band c-fosc cap-pagina">
+    <h1><span class="box">El taller</span></h1>
+    <p>Un local amb bancs de treball, eines compartides i gent que en sap. Obrim tres dies a la setmana i fem sessions temàtiques.</p>
+  </header>
+
+  <div class="band c-blau lema">
+    <span class="rw"><span class="rv box" style="--d:0">Aquí no t'ho arreglem.</span></span>
+    <span class="rw"><span class="rv box" style="--d:1">Ho arreglem amb tu.</span></span>
+  </div>
+
+  <ol class="band c-paper passos" aria-label="Com funciona">
+    <li>
+      <span class="n">1</span>
+      <h2>Porta-ho</h2>
+      <p>Vine en horari obert amb l'objecte espatllat. Si és gran, envia'ns una foto abans.</p>
+    </li>
+    <li>
+      <span class="n">2</span>
+      <h2>Ho obrim junts</h2>
+      <p>Diagnostiquem el problema al banc i decidim si val la pena reparar-lo i amb quin recanvi.</p>
+    </li>
+    <li>
+      <span class="n">3</span>
+      <h2>Te l'emportes</h2>
+      <p>Funcionant, o sabent exactament per què no. Les eines i la feina són gratuïtes; els recanvis, a preu de cost.</p>
+    </li>
+  </ol>
+
+  <section class="band c-groc horari" aria-labelledby="h-horari">
+    <h2 id="h-horari"><span class="box">Horari obert</span></h2>
+    <div class="taula">
+      <table>
+        <tr data-dia="4"><th scope="row">Dijous</th><td>17:00 – 21:00</td><td>Banc obert</td></tr>
+        <tr data-dia="5"><th scope="row">Divendres</th><td>17:00 – 21:00</td><td>Banc obert</td></tr>
+        <tr data-dia="6"><th scope="row">Dissabte</th><td>10:00 – 14:00</td><td>Sessions temàtiques</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <a class="band c-oxid seguent" href="agenda.html">
+    <span class="mono">Properes sessions</span>
+    <span class="box">Mira l'agenda</span>
+    <span class="fletxa" aria-hidden="true">→</span>
+  </a>
+</main>
+
+<footer class="band c-fosc peu">
+  <span class="regle" aria-hidden="true"></span>
+  <p class="mono">Ferralla · taller de reparació comunitari</p>
+  <p>Projecte d'estudi: el taller, les sessions i el correu són inventats.</p>
+</footer>
+<div class="persiana" aria-hidden="true"></div>
+
+<script src="data/agenda.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/router.js"></script>
+</body>
+</html>

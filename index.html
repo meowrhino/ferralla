@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ferralla</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Taller de reparació comunitari: bicis, electrònica, roba, fusta i paper.">
+<meta name="theme-color" content="#25282c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@200;300;400&family=IBM+Plex+Mono:wght@400&display=swap">
+<link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+<header class="cap">
+  <a class="logo box" href="./">Ferralla</a>
+  <nav class="nav" aria-label="Principal">
+    <a href="agenda.html" data-nav="agenda">Agenda</a>
+    <a href="taller.html" data-nav="taller">El taller</a>
+  </nav>
+  <span class="estat mono" aria-live="polite"></span>
+</header>
+
+<main id="swup" data-page="home">
+  <noscript><p class="band c-paper">L'agenda necessita JavaScript. Mira <a href="agenda.html">l'agenda</a>.</p></noscript>
+</main>
+
+<footer class="band c-fosc peu">
+  <span class="regle" aria-hidden="true"></span>
+  <p class="mono">Ferralla · taller de reparació comunitari</p>
+  <p>Projecte d'estudi: el taller, les sessions i el correu són inventats.</p>
+</footer>
+<div class="persiana" aria-hidden="true"></div>
+
+<script src="data/agenda.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/router.js"></script>
+</body>
+</html>
